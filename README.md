@@ -52,7 +52,7 @@ The signal logic is pure Python and the clients are faked, so the tests run offl
 A scheduled workflow checks the pinned dependencies once a week at a random time, bumps them when the tests still pass and records the result in [MAINTENANCE.md](MAINTENANCE.md).
 
 <!-- maintenance:start -->
-**Last maintenance:** 2026-11-02 · All 3 pinned packages current · tests ✅ 14 passed, 1 warning
+**Last maintenance:** 2026-11-15 · Updated alpaca-py 0.44.0 → 0.45.0 · tests ✅ 14 passed
 <!-- maintenance:end -->
 
 ## License
